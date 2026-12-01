@@ -2,6 +2,8 @@
 
 **Question:** which weather, time and road features predict whether a US road accident will be severe, so authorities can target warnings and resources?
 
+**Why it matters:** an emergency service could use a model like this to send help to the likely-severe crashes first. On validation data it finds 76% of severe accidents, and 82% of the accidents it flags really are severe (PR-AUC 0.87 vs 0.34 by chance). Checking the data also stopped a false conclusion: the apparent fall in severe accidents from 36% to 3% was a change of data supplier, not safer roads.
+
 **Data:** [US Accidents 2016–2023](https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents) (Kaggle), 7.7 million rows.
 **Tools:** Python (pandas, scikit-learn, XGBoost), SQL, Power BI.
 
